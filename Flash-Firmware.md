@@ -1,4 +1,3 @@
-## Flash Firmware
 
 Dans cette première partie le but a été de flasher le firmware donné pour le projet sur notre board Arduino Uno, pour ce faire on a dû effectuer l'installation de avrdude qui lui était disponible dans les outils Arduino IDE déjà disponible sur l'ordinateur.
 
