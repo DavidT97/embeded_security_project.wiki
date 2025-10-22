@@ -1,4 +1,3 @@
-# Montage et Analyse de la Consommation avec ChipWhisperer Nano
 
 ## Sommaire
 - [Montage](#-montage)
