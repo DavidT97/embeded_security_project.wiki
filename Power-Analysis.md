@@ -1,17 +1,4 @@
 
-## Sommaire
-- [Montage](#-montage)
-- [Configuration](#-configuration)
-- [Analyse des Traces de Consommation](#-analyse-des-traces-de-consommation)
-  - [Analyse caractère par caractère](#analyse-caractère-par-caractère)
-  - [Référence vide vs caractères ASCII](#référence-vide-vs-caractères-ascii)
-  - [Réduction de la fenêtre d’observation](#réduction-de-la-fenêtre-dobservation)
-- [Tentatives de Reconstruction du Mot de Passe](#-tentatives-de-reconstruction-du-mot-de-passe)
-- [Problèmes rencontrés](#-problèmes-rencontrés)
-- [Conclusion](#-conclusion)
-
----
-
 ## Montage
 
 <p align="center">
@@ -37,7 +24,7 @@ Enfin, le **Trigger** (signal de déclenchement) est indispensable pour obtenir 
 Afin d’utiliser correctement la STM32, il a fallu **passer les pins en haute impédance**.  
 Un **firmware en C (.c)** nous était fourni pour cela, mais la ChipWhisperer ne permet pas de flasher directement un fichier `.c` — nous avons donc dû générer un **fichier .hex**.
 
-### Étapes :
+### Étapes de creation .hex :
 1. Copier un **Makefile existant** depuis `simple-serial-base/`
 2. Modifier les chemins pour pointer vers notre projet
 3. Lancer la commande `make`
