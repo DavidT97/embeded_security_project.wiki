@@ -57,7 +57,7 @@ Ensuite, dans **Jupyter**, il suffit d’indiquer le **chemin du fichier .hex** 
 
 ---
 
-## Analyse des Traces de Consommation
+## Analyse de Consommation
 
 ### Analyse caractère par caractère
 
