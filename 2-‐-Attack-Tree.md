@@ -1,8 +1,17 @@
-Pour commencer on doit définir une stratégie d'attaque.
+# Stratégie d'attaque 
 
-Il y a deux possibilités qui s'offre à nous, du Fault Injection ou du Power Analysis. Cependant avant de définir ce qu'on choisi on va effectuer des tests pour mieux comprendre les réponses du système.
+## Contexte et objectif
+
+Pour commencer, il faut **définir une stratégie d'attaque** claire.  
+Deux approches principales s'offrent à nous :
+
+- **Fault Injection (FI)** — provoquer des erreurs matérielles ou logicielles (ex. glitchs, variations d'alimentation) pour modifier le comportement du device,  
+- **Power Analysis (PA)** — observer la consommation électrique pour en déduire des informations secrètes.
+
+Avant de choisir définitivement, nous effectuons des **tests exploratoires** afin de mieux comprendre les réponses du système cible.
 
 <div align="center">
-<img width="749" height="520" alt="Identification" src="https://github.com/user-attachments/assets/a515d6c3-1371-4ccd-8239-036a2e8decfc" />
-
+  <img width="900" alt="Identification (1)" src="https://github.com/user-attachments/assets/311b5f0d-a2fa-46b5-9d09-b53707e26e62" />
 </div>
+
+> Notre but : **récupérer le secret** qui est caché à l'intérieur de l'Arduino.
