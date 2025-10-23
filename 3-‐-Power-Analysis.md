@@ -135,6 +135,36 @@ Pour fiabiliser la méthode, il serait nécessaire :
 - Et éventuellement de **moyenner les traces** pour réduire le bruit.
 
 ---
+## Gravité de l'attaque
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/34848675-7de1-4705-abb2-5fe272ce2a85" width="800" />
+</p>
+<p align="center"><em>Figure 16 : Score du NIST</em></p>
+
+### Metrics utilisées
+
+| Metric | Valeur | Description |
+|--------|--------|-------------|
+| **Attack Vector (AV)** | Physical (P) | L'attaquant doit avoir un accès physique à l'appareil. |
+| **Attack Complexity (AC)** | Low (L) | L'attaque peut être réalisée sans conditions particulières. |
+| **Privileges Required (PR)** | None (N) | Aucun privilège n'est requis pour exploiter la vulnérabilité. |
+| **User Interaction (UI)** | None (N) | Aucune interaction de l'utilisateur n'est nécessaire. |
+| **Scope (S)** | Unchanged (U) | L'impact est limité à l'Arduino Uno. |
+| **Confidentiality Impact (C)** | High (H) | La vulnérabilité permet d'accéder à des informations sensibles. |
+| **Integrity Impact (I)** | None (N) | Il n'y a pas d'impact sur l'intégrité des données. |
+| **Availability Impact (A)** | None (N) | Il n'y a pas d'impact sur la disponibilité du système. 
+
+
+- **Score CVSS v4.0 : 4.1** 
+
+### Remarques
+
+- L'accès physique reste requis pour exploiter cette vulnérabilité.  
+- La confidentialité est le seul impact critique identifié (C = High).  
+- L'intégrité et la disponibilité ne sont pas affectées.  
+- Pour augmenter la précision, on pourrait ajouter les **Temporal Metrics** et les **Environmental Metrics** correspondant au contexte exact de déploiement.  
+
+***
 
 ## Conclusion
 
