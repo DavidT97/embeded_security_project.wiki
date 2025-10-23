@@ -58,4 +58,4 @@ En reconnectant la console série sur les bonnes broches, nous avons obtenu une 
 
 <p align="center"> <img src="https://github.com/user-attachments/assets/80ce9a2d-366b-4fa0-8ac6-476132572bc5" width="800" alt="Figure 4 - Deuxième connexion PuTTY"> </p> <p align="center"><em>Figure 4 : Deuxième connexion série — affichage d'un message au démarrage (possiblement un hash)</em></p>
 
-À cet endroit, le système demande un mot de passe. C’est le point de départ pour tenter des approches d’exploitation (par ex. attaques par force brute, side-channel, timing, etc.).
+À cet endroit, le système demande un mot de passe. C’est le point de départ pour tenter des approches d’exploitation (par ex. side-channel, timing, etc.).
