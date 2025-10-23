@@ -33,7 +33,7 @@ Une fois `avrdude` accessible, la commande utilisée pour flasher notre binaire 
 ```bash
 avrdude -v -patmega328p -carduino -P COM12 -b115200 -U flash:w:secure_sketch.elf
 ```
-## Connexion série et debugging
+## Connexion série
 
 Après flash, nous avons utilisé PuTTY (ou tout autre terminal série) pour observer la sortie série à 115200 bauds.
 
