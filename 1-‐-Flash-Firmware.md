@@ -1,4 +1,4 @@
-# Flash du firmware sur Arduino Uno (AVR/Atmega328P)
+# Flash du firmware sur Arduino Uno (Atmega328P)
 
 ---
 
