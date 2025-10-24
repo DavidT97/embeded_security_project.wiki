@@ -84,7 +84,9 @@ bool early_exit_compare(const char *attempt) {
   // ensure attempt has no extra characters
   return true;
 }
+
 ```
+Sur la partie code du projet vous retrouverez toutes les informations concernant ce code ainsi que celui utilisé pour l'attaque du mot de passe.
 
 ***
 
