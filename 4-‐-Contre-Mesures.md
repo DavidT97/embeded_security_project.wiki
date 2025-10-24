@@ -86,7 +86,7 @@ bool early_exit_compare(const char *attempt) {
 }
 
 ```
-Sur la partie code du projet vous retrouverez toutes les informations concernant ce code ainsi que celui utilisé pour l'attaque du mot de passe.
+Sur la section code du projet Github vous retrouverez toutes les informations concernant ce code ainsi que celui utilisé pour l'attaque du mot de passe.
 
 ***
 
