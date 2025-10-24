@@ -84,3 +84,18 @@ bool early_exit_compare(const char *attempt) {
   // ensure attempt has no extra characters
   return true;
 }
+```
+
+***
+
+## Autre Vecteur d'Attaque
+
+<p align="center">
+  
+ <img width="800" alt="Identification (2)" src="https://github.com/user-attachments/assets/5220ad11-5d6d-4f63-b03a-a01e0ec6c215" />
+
+</p>
+<p align="center"><em>Figure 18 : Attack Tree en réponse à la contre-mesure</em></p>
+
+Après avoir implémenter la contre mesure c'est devenu beaucoup plus difficile de repérer des pics de consommation. Le plus simple cette fois ci serait de change de méthode pour essayer d'implémenter un Fault Injection qui permettrait de bypass le mot de passe et ensuite d'aller le modifier ou copier puis de récupérer par la même occasion le secret à l'interieur.
+
