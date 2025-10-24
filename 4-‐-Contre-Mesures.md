@@ -97,5 +97,5 @@ bool early_exit_compare(const char *attempt) {
 </p>
 <p align="center"><em>Figure 18 : Attack Tree en réponse à la contre-mesure</em></p>
 
-Après avoir implémenter la contre mesure c'est devenu beaucoup plus difficile de repérer des pics de consommation. Le plus simple cette fois ci serait de change de méthode pour essayer d'implémenter un Fault Injection qui permettrait de bypass le mot de passe et ensuite d'aller le modifier ou copier puis de récupérer par la même occasion le secret à l'interieur.
+Après avoir implémenter la contre mesure c'est devenu beaucoup plus difficile de repérer des pics de consommation. Le plus simple cette fois ci serait de changer de méthode pour essayer d'implémenter un **Fault Injection** qui permettrait de bypass le mot de passe et ensuite d'aller le modifier ou copier, puis de récupérer par la même occasion le secret à l'interieur.
 
